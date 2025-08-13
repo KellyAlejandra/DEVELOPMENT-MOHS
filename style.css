@@ -1,0 +1,35 @@
+body{
+   background-color:rgb(223, 238, 238);
+}
+
+.titulo{
+    background-color: rgb(202, 227, 241);
+    text-align: center ;
+}
+
+.subtitulo{
+
+    text-align: center ;
+
+}
+
+h3{
+    text-align: center ;
+}
+
+.alinear_flex{
+    display: flex;
+    justify-content: center;
+}
+
+.boton a{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(153, 202, 241);
+    text-align: center ;
+    display: flex;
+    justify-content: center;
+
+
+
+}
